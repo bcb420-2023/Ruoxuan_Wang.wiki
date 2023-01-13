@@ -2,7 +2,7 @@ Welcome to the RuoXuan_Wang wiki!
 
 This wiki is Rochelle's Journal for BCB420.
 
-Each entry will be linked to this page, and the purpose of the journal is to document all elements of work in this course.
+Each entry will be linked to this page, and the purpose of the journal is to document all elements of work in this course, developing good habits for future projects.
 
 # About Me
 * BCB spec
